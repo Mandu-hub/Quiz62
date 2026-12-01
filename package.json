@@ -1,0 +1,1 @@
+{"name":"class62-quiz-show","version":"1.0.0","private":true,"type":"module","scripts":{"build":"tailwindcss -i ./src/input.css -o ./public/tailwind.css --minify","deploy":"npm run build && wrangler deploy","dev":"npm run build && wrangler dev"},"devDependencies":{"tailwindcss":"^3.4.17","wrangler":"^4.0.0"}}
